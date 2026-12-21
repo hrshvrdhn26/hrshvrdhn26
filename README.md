@@ -1,29 +1,31 @@
-[![Harshvardhan Galande — open my portfolio](neural-noir.png)](https://hrshvrdhn26.github.io/)
+# Harshvardhan Galande
 
-## AI/ML engineer · Pune, India
+**AI/ML Engineer · Pune, India**
 
-[**Portfolio ↗**](https://hrshvrdhn26.github.io/) · [Résumé (PDF)](https://hrshvrdhn26.github.io/Harshvardhan-Galande.pdf) · [LinkedIn](https://www.linkedin.com/in/harshvardhangalande) · [Email](mailto:hrshvrdhn26@gmail.com)
+[Portfolio ↗](https://hrshvrdhn26.github.io/) &nbsp; / &nbsp; [Résumé PDF](https://hrshvrdhn26.github.io/Harshvardhan-Galande.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/harshvardhangalande) &nbsp; / &nbsp; [Email](mailto:hrshvrdhn26@gmail.com)
 
-I build Python applications that help people make decisions and find information. During my AI/ML internship at Nexvia, I worked on a question that shaped my fraud detection project: **how many false alarms are worth catching one more fraudulent transaction?**
+I build machine learning pipelines and search tools in Python. At Nexvia, I worked on fraud detection, balancing the cost of missed fraud against the number of alerts an analyst has to review.
 
-I graduated in Computer Engineering from MES Wadia College of Engineering in 2026. I’m looking for AI/ML and applied GenAI roles in Pune or remote within India.
+I'm a 2026 Computer Engineering graduate from MES Wadia College of Engineering, open to AI/ML roles in Pune or remote within India.
 
-### Selected work
+## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| [Fraud detection](https://github.com/hrshvrdhn26/real-time-fraud-detection) | A scoring API and streaming pipeline trained on synthetic PaySim data. On the chronological test set, the model caught **1,243 of 1,252 fraud cases** with 719 false alarms. [Test results](https://github.com/hrshvrdhn26/real-time-fraud-detection/blob/master/reports/test_metrics.json) |
-| [DSA video search](https://github.com/hrshvrdhn26/DSA-RAG-System) | A retrieval system for 70+ tutorials. Ask a question and jump to the timestamp behind the answer. |
-| [Résumé assistant](https://github.com/hrshvrdhn26/AIPowered_Resume_Platform) | A FastAPI service that routes recruiter questions to structured fields or résumé text and streams answers through Groq. [Try the assistant](https://aipowered-resume-platform-1.onrender.com/) |
+<a href="https://github.com/hrshvrdhn26/real-time-fraud-detection"><img src="./fraud-results.svg" width="49%" alt="Fraud detection on 89,466 held-out PaySim transactions. Recall 99.28%, precision 63.35%."></a>
+<a href="https://github.com/hrshvrdhn26/DSA-RAG-System"><img src="./transcript-index.svg" width="49%" alt="DSA video search. Distribution of 3,472 transcript passages across 61 videos in the repository."></a>
 
-### Try the demos
+**[Real-time fraud detection](https://github.com/hrshvrdhn26/real-time-fraud-detection)** · XGBoost, FastAPI, Redpanda  
+I trained a classifier on synthetic PaySim transactions and tuned its threshold on validation data. It flagged 1,243 of 1,252 fraud cases with 719 false alarms. [See the test results](https://github.com/hrshvrdhn26/real-time-fraud-detection/blob/master/reports/test_metrics.json)
 
-[![Portfolio preview — open the interactive fraud threshold, transcript search and café ordering demos](portfolio.jpg)](https://hrshvrdhn26.github.io/#work)
+**[DSA video search](https://github.com/hrshvrdhn26/DSA-RAG-System)** · Sentence Transformers, Qdrant, Groq  
+Ask a question about an algorithm and jump to the relevant moment in a tutorial. I kept timestamps with each [transcript passage](https://github.com/hrshvrdhn26/DSA-RAG-System/blob/main/backend/data/transcript_chunks.json) so readers can check the answer against the video.
 
-[Adjust the fraud threshold or trace a search result](https://hrshvrdhn26.github.io/#work) · [Explore the portfolio source](https://github.com/hrshvrdhn26/hrshvrdhn26.github.io)
+**[Résumé assistant](https://github.com/hrshvrdhn26/AIPowered_Resume_Platform)** · FastAPI, Pydantic, Groq  
+I built a service that answers recruiter questions using structured résumé fields and the original PDF text. It supports follow-up questions and streams responses. [Try the assistant](https://aipowered-resume-platform-1.onrender.com/)
 
-### Tools I use
+[**Explore interactive demos ↗**](https://hrshvrdhn26.github.io/#work) &nbsp; · &nbsp; [Portfolio source](https://github.com/hrshvrdhn26/hrshvrdhn26.github.io)
 
-- **Modeling and evaluation** — Python, SQL, pandas, NumPy, scikit-learn, XGBoost, SHAP, MLflow
-- **Retrieval and language models** — Sentence Transformers, Qdrant, Groq, LangGraph
-- **APIs and data systems** — FastAPI, Pydantic, PostgreSQL, Redpanda, Docker
+## Technical skills
+
+- **Modeling** — Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, MLflow
+- **Retrieval and generation** — Sentence Transformers, Qdrant, Groq, LangGraph
+- **Backend and data** — SQL, PostgreSQL, FastAPI, Pydantic, Redpanda, Docker

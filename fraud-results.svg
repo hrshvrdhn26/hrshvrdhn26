@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="208" viewBox="0 0 440 208" role="img" aria-label="Classification metrics on held-out PaySim transactions">
+<style>
+.bg{fill:#f6f8fa;stroke:#d1d9e0} .ink{fill:#1f2328} .muted{fill:#475569} .accent{fill:#0969da} .bar{fill:#2882da} .track{fill:#d9e1eb} .highlight{fill:#0969da}
+@media(prefers-color-scheme:dark){.bg{fill:#151b23;stroke:#3d444d} .ink{fill:#f0f6fc} .muted{fill:#b0bdca} .accent,.highlight{fill:#79c0ff} .bar{fill:#4c9eee} .track{fill:#374556}}
+</style>
+<rect class="bg" x="1" y="1" width="438" height="206" rx="12"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text class="accent" x="22" y="33" font-size="15" font-weight="bold" letter-spacing="1.6">FRAUD DETECTION</text>
+<path d="M402 34L416 20M403 20H416V33" stroke="#3887d9" stroke-width="2" fill="none"/>
+<text class="ink" x="21" y="83" font-size="38" letter-spacing="-1.3" font-weight="bold">89,466 transactions</text>
+<text class="muted" x="23" y="110" font-size="17">Chronological test set · PaySim</text><text class="ink" x="23" y="146" font-size="17">Recall</text><rect class="track" x="111" y="136" width="222" height="8" rx="4"/><rect class="highlight" x="111" y="136" width="220.40" height="8" rx="4"/><text class="ink" x="417" y="146" text-anchor="end" font-size="17" font-weight="bold">99.28%</text><text class="ink" x="23" y="180" font-size="17">Precision</text><rect class="track" x="111" y="170" width="222" height="8" rx="4"/><rect class="highlight" x="111" y="170" width="140.65" height="8" rx="4"/><text class="ink" x="417" y="180" text-anchor="end" font-size="17" font-weight="bold">63.35%</text></g></svg>
